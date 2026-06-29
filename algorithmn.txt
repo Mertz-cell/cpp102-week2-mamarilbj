@@ -1,0 +1,8 @@
+Algorithm
+Step 1: Start.
+Step 2: num52
+Step 3: num67
+Step 4: compute sum = num52 + num67
+Step 5: 119
+Step 6: End
+
