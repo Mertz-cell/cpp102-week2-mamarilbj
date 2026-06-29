@@ -1,0 +1,7 @@
+flowchart TD 2
+    A([start]) --> B[/input grade1/]
+    B --> C[/input grade2/]
+    C --> D[/input grade3/]
+    D --> E[average = (grade1+grade2+grade3) /3]
+    E --> F(/Display average/)
+    F --> g([End])

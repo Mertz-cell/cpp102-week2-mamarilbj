@@ -1,0 +1,26 @@
+Pseudocode 1
+START
+INPUT num1
+INPUT num2
+PROCESS sum = num1 + num2
+DISPLAY sum
+END
+----------------------------
+Pseudocode 2
+START
+INPUT grade1
+INPUT grade2
+INPUT grade3
+PROCESS average = (grade1 + grade2 + grade3)
+DISPLAY average
+END
+----------------------------
+Pseudocode 3
+START
+INPUT number
+IF number 2 = 0 THEN
+      DISPLAY "Even"
+ESLE
+      DISPLAY "Odd"
+END IF
+END

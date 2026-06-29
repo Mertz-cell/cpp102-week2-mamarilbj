@@ -1,0 +1,6 @@
+Flowchart td 1
+A([Start]) --> B[/Input num1/]
+B --> C[/Input num1/]
+C --> D[sum = num1 + num2]
+D --> E[/Display sum/]
+E --> F([End])

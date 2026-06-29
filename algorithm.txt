@@ -1,0 +1,28 @@
+Algorithm
+Step 1: Start.
+Step 2: num1
+Step 3: num2
+Step 4: compute sum = num1 + num2
+Step 5: Display sum
+Step 6: End
+
+-----------------------------------
+
+Algorithm 2
+Step 1: Start
+Step 2: Grade1
+Step 3: Grade2
+Step 4: Grade3
+Step 5: Grade1+grade2+grade3
+Step 6: Total score/average
+Step 7: End
+
+-----------------------------------
+
+Algorithm 3
+Step 1: Start
+Step 2: Store it as number
+Step 3: MOD 2 equals 0
+Step 4: Yes - "even"
+Step 5: No - "odd"
+Step 6: End
